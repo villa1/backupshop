@@ -1,0 +1,114 @@
+{
+  "common": {
+    "appName": "BMJ Plant Store",
+    "selectLanguage": "Pilih Bahasa",
+    "loading": "Memuat...",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "save": "Simpan",
+    "delete": "Hapus",
+    "edit": "Ubah",
+    "close": "Tutup",
+    "back": "Kembali",
+    "next": "Selanjutnya",
+    "previous": "Sebelumnya",
+    "submit": "Kirim",
+    "search": "Cari",
+    "filter": "Filter",
+    "reset": "Reset",
+    "noData": "Tidak ada data tersedia",
+    "toggleTheme": "Ganti tema"
+  },
+  "theme": {
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Sistem"
+  },
+  "navigation": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "services": "Layanan",
+    "contact": "Kontak",
+    "language": "Bahasa",
+    "dashboard": "Dasbor",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "logout": "Keluar",
+    "login": "Masuk"
+  },
+  "auth": {
+    "login": {
+      "title": "Masuk",
+      "email": "Email",
+      "password": "Kata Sandi",
+      "emailPlaceholder": "Masukkan email Anda",
+      "passwordPlaceholder": "Masukkan kata sandi Anda",
+      "submit": "Masuk",
+      "forgotPassword": "Lupa kata sandi?",
+      "noAccount": "Belum punya akun?",
+      "signUp": "Daftar",
+      "invalidCredentials": "Kredensial tidak valid. Silakan gunakan akun yang tersedia.",
+      "fillAllFields": "Silakan isi semua kolom",
+      "testCredentials": "Kredensial Uji Coba",
+      "signInWithGoogle": "Masuk dengan Google",
+      "orContinueWith": "Atau lanjutkan dengan",
+      "admin": "Admin",
+      "user": "Pengguna"
+    },
+    "logout": {
+      "title": "Keluar",
+      "confirm": "Apakah Anda yakin ingin keluar?",
+      "success": "Berhasil keluar"
+    }
+  },
+  "home": {
+    "features": {
+      "typeSafe": "Mesin Multi-Bahasa Type-Safe",
+      "localStorage": "Penyimpanan lokal preferensi bahasa",
+      "rtl": "Dukungan RTL bawaan untuk bahasa Arab",
+      "rbac": "Kontrol Akses Berbasis Peran",
+      "seo": "SEO Programatis & Metadata Dinamis",
+      "production": "Arsitektur SaaS siap produksi",
+      "stack": "Next.js 16, TypeScript & Tailwind",
+      "ui-experience": "Komponen shadcn/ui yang sepenuhnya dapat dikustomisasi"
+    }
+  },
+  "about": {
+    "title": "Tentang",
+    "description": "Informasi tentang kami"
+  },
+  "dashboard": {
+    "admin": {
+      "title": "Dasbor Admin",
+      "totalUsers": "Total Pengguna",
+      "activeSessions": "Sesi Aktif",
+      "adminUsers": "Pengguna Admin",
+      "adminInfo": "Info Admin",
+      "loggedInAs": "Anda masuk sebagai",
+      "adminOnly": "Halaman ini hanya dapat diakses oleh administrator."
+    },
+    "user": {
+      "title": "Dasbor Pengguna",
+      "profile": "Profil Pengguna",
+      "email": "Email",
+      "role": "Peran",
+      "userId": "ID Pengguna"
+    }
+  },
+  "sidebar": {
+    "adminPanel": "Panel Admin",
+    "userPanel": "Panel Pengguna",
+    "menu": "Menu",
+    "theme": "Tema",
+    "language": "Bahasa"
+  },
+  "errors": {
+    "404": "Halaman tidak ditemukan",
+    "401": "Tidak terotorisasi",
+    "403": "Akses ditolak",
+    "500": "Kesalahan server internal",
+    "generic": "Terjadi kesalahan. Silakan coba lagi."
+  }
+}

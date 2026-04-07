@@ -1,0 +1,741 @@
+﻿
+C:\Users\bulder\lobable\freshboiler\migration-project\prisma\seed.ts
+    15:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+    37:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+    51:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+    66:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   127:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   401:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   460:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   494:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   580:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   697:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   713:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   731:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   738:5  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   908:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   946:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1135:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1158:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1163:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1164:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1165:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1166:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1167:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1168:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1169:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1170:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1171:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1172:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1173:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1174:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  1175:3  warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\check-css-braces.cjs
+   1:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   1:12  error    'require' is not defined                                                           no-undef
+  11:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  15:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  23:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\cleanup-css.cjs
+   1:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   1:12  error    'require' is not defined                                                           no-undef
+   2:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   2:14  error    'require' is not defined                                                           no-undef
+   4:25  error    '__dirname' is not defined                                                         no-undef
+   5:26  error    '__dirname' is not defined                                                         no-undef
+  54:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  55:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  56:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  57:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  58:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\copy-components.cjs
+   25:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   25:12  error    'require' is not defined                                                           no-undef
+   26:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   26:14  error    'require' is not defined                                                           no-undef
+   28:30  error    '__dirname' is not defined                                                         no-undef
+   29:29  error    '__dirname' is not defined                                                         no-undef
+   63:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   89:3   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   92:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   95:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   98:32  error    '__dirname' is not defined                                                         no-undef
+   99:32  error    '__dirname' is not defined                                                         no-undef
+  121:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  124:32  error    '__dirname' is not defined                                                         no-undef
+  125:32  error    '__dirname' is not defined                                                         no-undef
+  127:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  130:31  error    '__dirname' is not defined                                                         no-undef
+  131:31  error    '__dirname' is not defined                                                         no-undef
+  133:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  135:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\copy-routes.cjs
+    6:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+    6:12  error    'require' is not defined                                                           no-undef
+    7:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+    7:14  error    'require' is not defined                                                           no-undef
+    9:30  error    '__dirname' is not defined                                                         no-undef
+   10:30  error    '__dirname' is not defined                                                         no-undef
+   11:33  error    '__dirname' is not defined                                                         no-undef
+   12:33  error    '__dirname' is not defined                                                         no-undef
+   25:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   32:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   38:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   67:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   69:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   74:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   86:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   88:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   93:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  109:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  111:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  116:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  133:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  135:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  140:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  150:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  152:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  157:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  160:3   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  166:3   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  169:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-async-params.cjs
+   14:12  error    A `require()` style import is forbidden                                                     @typescript-eslint/no-require-imports
+   14:12  error    'require' is not defined                                                                    no-undef
+   15:14  error    A `require()` style import is forbidden                                                     @typescript-eslint/no-require-imports
+   15:14  error    'require' is not defined                                                                    no-undef
+   17:26  error    '__dirname' is not defined                                                                  no-undef
+   76:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error           no-console
+   88:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error           no-console
+  121:9   error    'funcOpenPattern' is assigned a value but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  121:9   warning  'funcOpenPattern' is assigned a value but never used                                        @typescript-eslint/no-unused-vars
+  152:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error           no-console
+  157:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error           no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-component-imports-v2.cjs
+   13:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   13:12  error    'require' is not defined                                                           no-undef
+   14:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   14:14  error    'require' is not defined                                                           no-undef
+   16:34  error    '__dirname' is not defined                                                         no-undef
+   71:25  error    '__dirname' is not defined                                                         no-undef
+  141:45  error    '__dirname' is not defined                                                         no-undef
+  142:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  147:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  149:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-component-imports-v3.cjs
+   6:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   6:12  error    'require' is not defined                                                           no-undef
+   7:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   7:14  error    'require' is not defined                                                           no-undef
+   9:23  error    '__dirname' is not defined                                                         no-undef
+  53:45  error    '__dirname' is not defined                                                         no-undef
+  54:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  59:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  61:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-component-imports.cjs
+  13:12  error    A `require()` style import is forbidden                                                @typescript-eslint/no-require-imports
+  13:12  error    'require' is not defined                                                               no-undef
+  14:14  error    A `require()` style import is forbidden                                                @typescript-eslint/no-require-imports
+  14:14  error    'require' is not defined                                                               no-undef
+  16:34  error    '__dirname' is not defined                                                             no-undef
+  17:5   error    'totalFixes' is assigned a value but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  17:5   warning  'totalFixes' is assigned a value but never used                                        @typescript-eslint/no-unused-vars
+  63:11  error    'fixes' is assigned a value but never used. Allowed unused vars must match /^_/u       no-unused-vars
+  63:11  warning  'fixes' is assigned a value but never used                                             @typescript-eslint/no-unused-vars
+  64:45  error    '__dirname' is not defined                                                             no-undef
+  65:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error      no-console
+  70:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error      no-console
+  72:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error      no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-css-imports.cjs
+   5:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   5:12  error    'require' is not defined                                                           no-undef
+   6:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   6:14  error    'require' is not defined                                                           no-undef
+  19:26  error    '__dirname' is not defined                                                         no-undef
+  27:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  31:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-imports.cjs
+   1:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   1:12  error    'require' is not defined                                                           no-undef
+   2:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   2:14  error    'require' is not defined                                                           no-undef
+  39:30  error    '__dirname' is not defined                                                         no-undef
+  64:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  70:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  71:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  72:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-relative-imports.cjs
+   9:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   9:12  error    'require' is not defined                                                           no-undef
+  10:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+  10:14  error    'require' is not defined                                                           no-undef
+  12:27  error    '__dirname' is not defined                                                         no-undef
+  69:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  75:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-remaining-types.cjs
+   5:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   5:12  error    'require' is not defined                                                           no-undef
+   6:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   6:14  error    'require' is not defined                                                           no-undef
+   8:26  error    '__dirname' is not defined                                                         no-undef
+  14:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  21:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  24:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  29:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  41:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  57:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  64:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  87:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  95:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-revalidate.cjs
+   7:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   7:12  error    'require' is not defined                                                           no-undef
+   8:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+   8:14  error    'require' is not defined                                                           no-undef
+  10:30  error    '__dirname' is not defined                                                         no-undef
+  11:27  error    '__dirname' is not defined                                                         no-undef
+  38:13  error    'fixes' is assigned a value but never used. Allowed unused vars must match /^_/u   no-unused-vars
+  38:13  warning  'fixes' is assigned a value but never used                                         @typescript-eslint/no-unused-vars
+  39:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  39:55  error    '__dirname' is not defined                                                         no-undef
+  45:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  51:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-route-imports.cjs
+    5:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+    5:12  error    'require' is not defined                                                           no-undef
+    6:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+    6:14  error    'require' is not defined                                                           no-undef
+    8:23  error    '__dirname' is not defined                                                         no-undef
+   91:45  error    '__dirname' is not defined                                                         no-undef
+   92:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   97:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  112:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\fix-types.cjs
+    1:12  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+    1:12  error    'require' is not defined                                                           no-undef
+    2:14  error    A `require()` style import is forbidden                                            @typescript-eslint/no-require-imports
+    2:14  error    'require' is not defined                                                           no-undef
+    4:30  error    '__dirname' is not defined                                                         no-undef
+   10:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   24:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   32:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   45:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   54:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   68:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+   91:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  107:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  116:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  139:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  153:7   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+  158:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error  no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\scripts\relocate-components.cjs
+   10:12  error    A `require()` style import is forbidden                                                       @typescript-eslint/no-require-imports
+   10:12  error    'require' is not defined                                                                      no-undef
+   11:14  error    A `require()` style import is forbidden                                                       @typescript-eslint/no-require-imports
+   11:14  error    'require' is not defined                                                                      no-undef
+   13:27  error    '__dirname' is not defined                                                                    no-undef
+  139:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  140:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  141:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  144:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  152:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  158:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  161:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  168:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  171:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  190:11  error    'count' is assigned a value but never used. Allowed unused vars must match /^_/u              no-unused-vars
+  190:11  warning  'count' is assigned a value but never used                                                    @typescript-eslint/no-unused-vars
+  191:5   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  193:5   error    'totalReplacements' is assigned a value but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  193:5   warning  'totalReplacements' is assigned a value but never used                                        @typescript-eslint/no-unused-vars
+  197:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  200:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  206:3   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  213:3   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  216:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  217:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+  218:1   warning  Unexpected console statement. Only these console methods are allowed: warn, error             no-console
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\app\(public)\knowledge\page.tsx
+  35:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  53:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  56:59  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  59:62  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  65:65  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  66:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  73:65  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  76:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  81:61  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  85:69  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  89:61  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  93:53  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\app\(public)\layanan\page.tsx
+  31:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  39:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  42:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  46:70  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  50:64  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  54:61  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  58:57  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  62:57  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  66:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  70:61  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  74:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  78:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\app\(public)\overview\page.tsx
+  36:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  47:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  49:60  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  52:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  56:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  60:59  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  64:59  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  68:53  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  72:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  76:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  80:69  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  84:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  88:59  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\app\(public)\page.tsx
+  40:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\app\(public)\portfolio\page.tsx
+  30:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\app\auth\register\page.tsx
+  6:10  error    'ROLE_IDS' is defined but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  6:10  warning  'ROLE_IDS' is defined but never used                                        @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\config\security.config.cjs
+  113:1  error  'module' is not defined  no-undef
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\admin\ArticleEditor.tsx
+   45:13  error    'data' is defined but never used. Allowed unused args must match /^_/u                                       no-unused-vars
+  284:21  warning  Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images  jsx-a11y/alt-text
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\admin\CouponManager.tsx
+  200:12  error  'data' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\admin\OrderSlideOver.tsx
+  59:21  error  'orderId' is defined but never used. Allowed unused args must match /^_/u    no-unused-vars
+  59:38  error  'newStatus' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\admin\PagesEditor\ArrayFieldEditor.tsx
+  6:14  error  'items' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\admin\PagesEditor\FieldRenderer.tsx
+  8:14  error  'field' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+  8:29  error  'value' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\admin\PagesEditor\ImageFieldUpload.tsx
+  10:14  error    'url' is defined but never used. Allowed unused args must match /^_/u        no-unused-vars
+  13:36  error    'fieldName' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+  13:36  warning  'fieldName' is defined but never used                                        @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\auth\LoginForm.tsx
+  13:10  error    'ROLE_IDS' is defined but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  13:10  warning  'ROLE_IDS' is defined but never used                                        @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\account\AddressFormDialog.tsx
+  30:18  error  'open' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+  32:14  error  'data' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\account\AddressList.tsx
+  29:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\AddressForm.tsx
+  13:15  error  'addressId' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\AddressSelector.tsx
+  15:14  error  'id' is defined but never used. Allowed unused args must match /^_/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      no-unused-vars
+  42:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\AddressSelector.tsx:42:5
+  40 |
+  41 |   useEffect(() => {
+> 42 |     fetchAddresses();
+     |     ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  43 |   }, [fetchAddresses]);
+  44 |
+  45 |   useEffect(() => {  react-hooks/set-state-in-effect
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\CheckoutContent.tsx
+  193:9  error    'resetCheckout' is assigned a value but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  193:9  warning  'resetCheckout' is assigned a value but never used                                        @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\CheckoutSuccess.tsx
+  21:12  warning  '_orderId' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\CouponInput.tsx
+  16:13  error  'coupon' is defined but never used. Allowed unused args must match /^_/u    no-unused-vars
+  16:29  error  'discount' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\PaymentMethodSelector.tsx
+  40:14  error  'method' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\checkout\ShippingSelector.tsx
+  25:14  error  'option' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\homepage\B2BSection.tsx
+   7:41  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  88:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\homepage\Hero.tsx
+  66:36  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\homepage\HeroBento.tsx
+  37:36  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  87:45  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\homepage\JournalSection.tsx
+  36:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  68:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\knowledge\CategoryNav.tsx
+   19:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   82:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  115:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\knowledge\EditorialBoard.tsx
+  77:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\knowledge\TrenSection.tsx
+  14:8  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\knowledge\article\ArticleDetailClient.tsx
+  19:12  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layanan\LayananSegmen.tsx
+  41:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  50:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\MobileBottomBarContext.tsx
+  7:17  error  'node' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\Navbar.tsx
+  36:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\Navbar.tsx:36:5
+  34 |   useEffect(() => {
+  35 |     const mq = window.matchMedia("(max-width: 767px)");
+> 36 |     setIsPhone(mq.matches);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  37 |     const handler = (e: MediaQueryListEvent) => {
+  38 |       setIsPhone(e.matches);
+  39 |       setMobileOpen(false);  react-hooks/set-state-in-effect
+  59:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\Navbar.tsx:59:7
+  57 |   useEffect(() => {
+  58 |     if (!isHomepage || !isPhone) {
+> 59 |       setHeroInView(true);
+     |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  60 |       return;
+  61 |     }
+  62 |     const hero = document.getElementById("hero");                                                        react-hooks/set-state-in-effect
+  75:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\Navbar.tsx:75:7
+  73 |   useEffect(() => {
+  74 |     if (!isPhone) {
+> 75 |       setNavHidden(false);
+     |       ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  76 |       return;
+  77 |     }
+  78 |                                                                                                                          react-hooks/set-state-in-effect
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\StaggerChildren.tsx
+  18:34  error  'd' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\layout\storefront-shell.tsx
+  14:57  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewContact.tsx
+   84:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  112:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewGallery.tsx
+  19:8   error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  61:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  75:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  93:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewLogistics.tsx
+  56:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewNetwork.tsx
+   79:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  114:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewStats.tsx
+  19:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewStickyNav.tsx
+  21:36  error    Compilation Skipped: Existing memoization could not be preserved
+
+React Compiler has skipped optimizing this component because the existing manual memoization could not be preserved. The inferred dependencies did not match the manually specified dependencies, which could cause the value to change more or less frequently than expected. The inferred dependency was `NAV_ITEMS`, but the source dependencies were []. Inferred dependency not present in source.
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewStickyNav.tsx:21:36
+  19 |   const [activeId, setActiveId] = useState<string>("tentang");
+  20 |
+> 21 |   const handleScroll = useCallback(() => {
+     |                                    ^^^^^^^
+> 22 |     const scrollY = window.scrollY + 160;
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 23 |     for (let i = NAV_ITEMS.length - 1; i >= 0; i--) {
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |     setActiveId(NAV_ITEMS[0].id);
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 31 |   }, []);
+     | ^^^^ Could not preserve existing manual memoization
+  32 |
+  33 |   useEffect(() => {
+  34 |     window.addEventListener("scroll", handleScroll, { passive: true });  react-hooks/preserve-manual-memoization
+  31:6   warning  React Hook useCallback has a missing dependency: 'NAV_ITEMS'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         react-hooks/exhaustive-deps
+  35:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewStickyNav.tsx:35:5
+  33 |   useEffect(() => {
+  34 |     window.addEventListener("scroll", handleScroll, { passive: true });
+> 35 |     handleScroll();
+     |     ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  36 |     return () => window.removeEventListener("scroll", handleScroll);
+  37 |   }, [handleScroll]);
+  38 |                                                                                                                          react-hooks/set-state-in-effect
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\overview\OverviewTeam.tsx
+  83:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\pdp\MobileBottomBar.tsx
+  23:52  warning  '_plantId' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\pdp\ProductCTA.tsx
+  17:10  warning  '_price' is defined but never used         @typescript-eslint/no-unused-vars
+  19:17  warning  '_shippingRisk' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\portfolio\detail\PortfolioDetailClient.tsx
+   40:9   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+   41:24  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  134:12  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  135:20  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  144:32  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\portfolio\detail\ProjectGallery.tsx
+  35:9  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\product\MobileFilterDrawer.tsx
+  59:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\product\MobileFilterDrawer.tsx:59:7
+  57 |   useEffect(() => {
+  58 |     if (isOpen) {
+> 59 |       setSelectedSort(activeFilters.sort || "newest");
+     |       ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  60 |       setSelectedCare(activeFilters.care || "");
+  61 |       setSelectedGroup(activeFilters.group || "");
+  62 |       setMinPrice(activeFilters.minPrice?.toString() || "");  react-hooks/set-state-in-effect
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\product\SearchStrip.tsx
+  68:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\product\ShopHero.tsx
+   7:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  57:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\product\ShopSidebar.tsx
+   3:8  error    'Link' is defined but never used. Allowed unused vars must match /^_/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        no-unused-vars
+   3:8  warning  'Link' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @typescript-eslint/no-unused-vars
+  68:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\product\ShopSidebar.tsx:68:5
+  66 |
+  67 |   useEffect(() => {
+> 68 |     setMinPrice(activeFilters.minPrice?.toString() || "");
+     |     ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  69 |     setMaxPrice(activeFilters.maxPrice?.toString() || "");
+  70 |   }, [activeFilters.minPrice, activeFilters.maxPrice]);
+  71 |  react-hooks/set-state-in-effect
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\wishlist\WishlistContent.tsx
+  18:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\storefront\wishlist\WishlistContent.tsx:18:7
+  16 |   useEffect(() => {
+  17 |     if (wishlistIds.length === 0) {
+> 18 |       setWishlistedPlants([]);
+     |       ^^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  19 |       return;
+  20 |     }
+  21 |  react-hooks/set-state-in-effect
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\views\ProductListingPage.tsx
+  14:10  error    'parsePrice' is defined but never used. Allowed unused vars must match /^_/u  no-unused-vars
+  14:10  warning  'parsePrice' is defined but never used                                        @typescript-eslint/no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\views\StaffDashboardPage.tsx
+   245:16  error    'v' is defined but never used. Allowed unused args must match /^_/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          no-unused-vars
+   440:10  error    'selectedOrderId' is assigned a value but never used. Allowed unused vars must match /^_/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   no-unused-vars
+   440:10  warning  'selectedOrderId' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+   575:44  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-explicit-any
+   588:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\views\StaffDashboardPage.tsx:588:5
+  586 |
+  587 |   useEffect(() => {
+> 588 |     loadInventory();
+      |     ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  589 |   }, []);
+  590 |
+  591 |   const handleInlineStockEdit = async (id: string, newStock: number) => {  react-hooks/set-state-in-effect
+  1046:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\components\views\StaffDashboardPage.tsx:1046:5
+  1044 |
+  1045 |   useEffect(() => {
+> 1046 |     loadReviews();
+       |     ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  1047 |   }, []);
+  1048 |
+  1049 |   const handleToggleVerified = async (id: string) => {                 react-hooks/set-state-in-effect
+  1182:29  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @next/next/no-img-element
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\hooks\use-search-suggestions.ts
+   47:7   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\hooks\use-search-suggestions.ts:47:7
+  45 |     const q = query.trim().toLowerCase();
+  46 |     if (!q) {
+> 47 |       setSuggestions([]);
+     |       ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  48 |       return;
+  49 |     }
+  50 |        react-hooks/set-state-in-effect
+  106:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\hooks\use-search-suggestions.ts:106:5
+  104 |
+  105 |   useEffect(() => {
+> 106 |     setActiveIndex(-1);
+      |     ^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  107 |   }, [suggestions]);
+  108 |
+  109 |   const handleKeyDown = useCallback(  react-hooks/set-state-in-effect
+  110:41  error  'value' is defined but never used. Allowed unused args must match /^_/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        no-unused-vars
+  110:56  error  'slug' is defined but never used. Allowed unused args must match /^_/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         no-unused-vars
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\lib\actions\order-actions.ts
+   79:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  172:47  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\ui\portal.tsx
+  15:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\bulder\lobable\freshboiler\migration-project\src\shared\ui\portal.tsx:15:5
+  13 |
+  14 |   useEffect(() => {
+> 15 |     setMounted(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  16 |   }, []);
+  17 |
+  18 |   if (!mounted) return null;  react-hooks/set-state-in-effect
+
+Γ£û 375 problems (221 errors, 154 warnings)
+

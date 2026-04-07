@@ -1,0 +1,81 @@
+---
+title: refresh
+description: API Reference for the refresh function.
+url: "https://nextjs.org/docs/app/api-reference/functions/refresh"
+version: 16.2.2
+lastUpdated: 2026-04-02
+prerequisites:
+  - "API Reference: /docs/app/api-reference"
+  - "Functions: /docs/app/api-reference/functions"
+---
+
+
+`refresh` allows you to refresh the client router from within a [Server Action](/docs/app/getting-started/mutating-data).
+
+## Usage
+
+`refresh` can **only** be called from within Server Actions. It cannot be used in Route Handlers, Client Components, or any other context.
+
+## Parameters
+
+```tsx
+refresh(): void;
+```
+
+## Returns
+
+`refresh` does not return a value.
+
+## Examples
+
+```ts filename="app/actions.ts" switcher
+'use server'
+
+import { refresh } from 'next/cache'
+
+export async function createPost(formData: FormData) {
+  const title = formData.get('title')
+  const content = formData.get('content')
+
+  // Create the post in your database
+  const post = await db.post.create({
+    data: { title, content },
+  })
+
+  refresh()
+}
+```
+
+```js filename="app/actions.js" switcher
+'use server'
+
+import { refresh } from 'next/cache'
+
+export async function createPost(formData) {
+  const title = formData.get('title')
+  const content = formData.get('content')
+
+  // Create the post in your database
+  const post = await db.post.create({
+    data: { title, content },
+  })
+
+  refresh()
+}
+```
+
+### Error when used outside Server Actions
+
+```ts filename="app/api/posts/route.ts" switcher
+import { refresh } from 'next/cache'
+
+export async function POST() {
+  // This will throw an error
+  refresh()
+}
+```
+---
+
+For a semantic overview of all documentation, see [/docs/sitemap.md](/docs/sitemap.md)
+
+For an index of all available documentation, see [/docs/llms.txt](/docs/llms.txt)

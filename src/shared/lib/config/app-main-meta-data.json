@@ -1,0 +1,117 @@
+{
+  "appName": "BMJ Plant Store",
+  "appType": "E-Commerce Storefront",
+  "tagline": "Spesialis Tanaman Hias Langka — Agregator Petani Cipanas",
+  "title": "BMJ Plant Store — Koleksi Tanaman Hias Langka Indonesia",
+  "description": "Koleksi Anthurium, Monstera, dan Philodendron langka. Agregator petani Cipanas — kualitas unggul, pengiriman terpercaya ke seluruh Indonesia.",
+  "locale": "id_ID",
+  "language": "id",
+  "domain": "https://bmjplantstore.com",
+  "canonicalPath": "/",
+  "applicationCategory": "WebApplication",
+  "audience": "Plant Collectors, Hobbyists, B2B Landscape",
+  "keywords": ["tanaman hias", "monstera", "philodendron", "anthurium", "tanaman langka", "bmj plant store"],
+  "features": ["E-Commerce", "Knowledge Hub", "Portfolio", "B2B Services"],
+  "languages": {
+    "supported": ["en", "bn", "ar", "fr", "es", "zh", "id"],
+    "default": "id",
+    "locales": {
+      "en": {
+        "code": "en",
+        "name": "English",
+        "nativeName": "English",
+        "locale": "en_US",
+        "direction": "ltr"
+      },
+      "bn": {
+        "code": "bn",
+        "name": "Bengali",
+        "nativeName": "বাংলা",
+        "locale": "bn_BD",
+        "direction": "ltr"
+      },
+      "ar": {
+        "code": "ar",
+        "name": "Arabic",
+        "nativeName": "العربية",
+        "locale": "ar_SA",
+        "direction": "rtl"
+      },
+      "fr": {
+        "code": "fr",
+        "name": "French",
+        "nativeName": "Français",
+        "locale": "fr_FR",
+        "direction": "ltr"
+      },
+      "es": {
+        "code": "es",
+        "name": "Spanish",
+        "nativeName": "Español",
+        "locale": "es_ES",
+        "direction": "ltr"
+      },
+      "zh": {
+        "code": "zh",
+        "name": "Chinese",
+        "nativeName": "简体中文",
+        "locale": "zh_CN",
+        "direction": "ltr"
+      },
+      "id": {
+        "code": "id",
+        "name": "Indonesian",
+        "nativeName": "Bahasa Indonesia",
+        "locale": "id_ID",
+        "direction": "ltr"
+      }
+    }
+  },
+  "organization": {
+    "name": "PT Bumi Mekarsari Jaya",
+    "legalName": "PT Bumi Mekarsari Jaya",
+    "url": "https://bmjplantstore.com",
+    "logo": "/logo.svg",
+    "description": "Spesialis tanaman hias langka dan agregator petani terbesar di Cipanas, Jawa Barat",
+    "foundingDate": "1995-01-01",
+    "email": "info@bmjplantstore.com",
+    "phone": "+62-812-3456-7890",
+    "address": {
+      "street": "Jl. Raya Cipanas",
+      "city": "Cipanas",
+      "region": "Jawa Barat",
+      "postalCode": "43253",
+      "country": "Indonesia",
+      "countryCode": "ID"
+    }
+  },
+  "contact": {
+    "supportEmail": "support@bmjplantstore.com",
+    "salesEmail": "sales@bmjplantstore.com",
+    "phoneNumber": "+62-812-3456-7890"
+  },
+  "social": {
+    "instagram": "https://instagram.com/bmjplantstore",
+    "facebook": "https://facebook.com/bmjplantstore",
+    "youtube": "https://youtube.com/@bmjplantstore"
+  },
+  "images": {
+    "og": "/og-image.webp",
+    "logo": "/logo.svg",
+    "ogWidth": 1200,
+    "ogHeight": 630
+  },
+  "icons": {
+    "favicon": "/favicon.ico",
+    "svg": "/icon.svg",
+    "appleTouchIcon": "/apple-touch-icon.png"
+  },
+  "theme": { "dark": "#0a1a0f", "light": "#faf9f6" },
+  "pricing": {
+    "model": "storefront",
+    "currency": "IDR",
+    "minPrice": "0",
+    "maxPrice": "50000000"
+  },
+  "manifest": "/manifest.json"
+}
